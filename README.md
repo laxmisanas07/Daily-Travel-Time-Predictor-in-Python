@@ -58,7 +58,12 @@ The dataset is created in CSV format (`travel_data.csv`) and contains the follow
    ```
 
 ---
+## Output
 
+### Travel Predictor
+![Output 1](image.png)
+
+---
 ## 📌 Example Input
 
 * Distance: 8 km
